@@ -1228,7 +1228,7 @@ display: block;
     text-align: justify;
     top: 96px;
     transform: translate(-50%,-50%);
-    width: 206px;} /*à modifier si vous modifiez la largeur de gif_pa */
+    width: 198px;} /*à modifier si vous modifiez la largeur de gif_pa */
 
 /*ce qui déclenche le hover qui part vers le haut, ne pas toucher*/
 .overflow {
